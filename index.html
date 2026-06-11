@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>幸运大转盘</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=ZCOOL+KuaiLe&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="marquee-bar">
+    <div class="marquee-track" id="marqueeTrack">
+      <span class="marquee-item">🎉 欢迎来到幸运大转盘！</span>
+    </div>
+  </div>
+
+  <main class="container">
+    <header class="header">
+      <h1 class="title">🎰 幸运大转盘</h1>
+      <p class="subtitle">转动幸运，赢取好礼！</p>
+    </header>
+
+    <section class="wheel-section">
+      <div class="wheel-wrapper">
+        <div class="wheel-pointer"></div>
+        <canvas id="wheelCanvas" width="500" height="500"></canvas>
+      </div>
+      <button id="spinBtn" class="spin-btn">
+        <span class="btn-text">开始抽奖</span>
+      </button>
+    </section>
+
+    <section class="records-section">
+      <div class="records-header">
+        <h2 class="records-title">📋 抽奖记录</h2>
+        <button id="clearBtn" class="clear-btn">清空记录</button>
+      </div>
+      <div class="table-wrapper">
+        <table class="records-table" id="recordsTable">
+          <thead>
+            <tr>
+              <th>序号</th>
+              <th>奖项名称</th>
+              <th>中奖时间</th>
+            </tr>
+          </thead>
+          <tbody id="recordsBody">
+            <tr class="empty-row">
+              <td colspan="3" class="empty-text">暂无抽奖记录，快来试试手气吧！</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
